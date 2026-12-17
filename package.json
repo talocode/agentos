@@ -1,0 +1,20 @@
+{
+  "name": "@talocode/agentos",
+  "version": "0.1.0",
+  "description": "Local-first Agent OS. One command wires Agent Wallet policy, memory, skills, and search, then exposes them over MCP. It does not sign.",
+  "type": "module",
+  "bin": {
+    "agentos": "./bin/agentos.mjs"
+  },
+  "exports": {
+    ".": "./src/os.mjs"
+  },
+  "files": ["bin", "src", "skills", "README.md", "LICENSE"],
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "publishConfig": { "access": "public" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/talocode/agentos.git"
+  }
+}
